@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/game-catalogue/static/css/main.060128b4.css",
+    "main.js": "/game-catalogue/static/js/main.e05c063f.js",
+    "index.html": "/game-catalogue/index.html",
+    "main.060128b4.css.map": "/game-catalogue/static/css/main.060128b4.css.map",
+    "main.e05c063f.js.map": "/game-catalogue/static/js/main.e05c063f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.060128b4.css",
+    "static/js/main.e05c063f.js"
+  ]
+}
