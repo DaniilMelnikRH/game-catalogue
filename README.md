@@ -18,3 +18,7 @@
 - Storybook
 - ESLint
 - Git
+
+## Ссылка на страницу проекта
+
+https://daniilmelnikrh.github.io/game-catalogue/
